@@ -18,7 +18,14 @@ export default function FrameKenanganPage() {
     return document.cookie.split('; ').find(row => row.startsWith(name + '='))?.split('=')[1];
   };
 
-  const paket = [
+    const paket: {
+    id: number;
+    nama: string;
+    harga: string;
+    hargaCoret?: string;
+    desc: string;
+    img: string;
+  }[] = [
     { 
       id: 1, 
       nama: 'Frame Only', 
@@ -44,7 +51,6 @@ export default function FrameKenanganPage() {
       img: '/assets/images/full-service.png' 
     }
   ];
-
   const handleImageUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
