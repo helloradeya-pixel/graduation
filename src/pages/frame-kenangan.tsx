@@ -22,7 +22,7 @@ export default function FrameKenanganPage() {
     { 
       id: 1, 
       nama: 'Frame Only', 
-      harga: '150.000', 
+      harga: '185.000', 
       //hargaCoret: '185.000', 
       desc: 'Frame Akrilik Premium 30x40 cm', 
       img: '/assets/images/frame-only.png' 
@@ -30,16 +30,16 @@ export default function FrameKenanganPage() {
     { 
       id: 2, 
       nama: 'Frame + Custom Design', 
-      harga: '180.000', 
-      hargaCoret: '200.000', 
+      harga: '220.000', 
+      //hargaCoret: '200.000', 
       desc: 'Frame 30x40 cm, Desain Nama & Jurusan, Free 1x Revisi', 
       img: '/assets/images/frame-custom.png' 
     },
     { 
       id: 3, 
       nama: 'Full Service', 
-      harga: '220.000', 
-      hargaCoret: '250.000', 
+      harga: '330.000', 
+      //hargaCoret: '250.000', 
       desc: 'Frame Akrilik Premium 30x40 cm, Desain Nama & Jurusan, Cetak 9 Foto, Free Layout & 1x Revisi', 
       img: '/assets/images/full-service.png' 
     }
